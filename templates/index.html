@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SME Business Portal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .hero-section {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 15px;
+        }
+        .hero-section p {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .feature-card {
+            background: white;
+            border-radius: 12px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none !important;
+            color: inherit;
+            display: block;
+            height: 100%;
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        .feature-card i {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+        .feature-card h5 {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #333;
+        }
+        .feature-card p {
+            color: #666;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .status-badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 30px;
+        }
+        .btn-feature {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white !important;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-feature:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        footer {
+            background: rgba(0,0,0,0.2);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+        .stats-section {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 40px 0;
+            color: white;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="status-badge">
+            <i class="fas fa-check-circle"></i> System Operational
+        </div>
+        <h1>SME Operations Portal</h1>
+        <p>Secure & Integrated Finance, Customer & Operations Management</p>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats-section row text-center">
+        <div class="col-md-4 stat-item">
+            <div class="stat-number">1,248</div>
+            <div class="stat-label">Customer Records</div>
+        </div>
+        <div class="col-md-4 stat-item">
+            <div class="stat-number">37</div>
+            <div class="stat-label">Pending Invoices</div>
+        </div>
+        <div class="col-md-4 stat-item">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Uptime</div>
+        </div>
+    </div>
+
+    <!-- Feature Cards -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <a href="/login" class="feature-card">
+                <i class="fas fa-sign-in-alt"></i>
+                <h5>Staff Login</h5>
+                <p>Access your secure account with authorized credentials</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="/search" class="feature-card">
+                <i class="fas fa-search"></i>
+                <h5>Customer Search</h5>
+                <p>Query customer records by ID, email, or company name</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a href="/upload" class="feature-card">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h5>Document Upload</h5>
+                <p>Upload and manage business documents securely</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="text-center mb-4">
+        <p style="color: white; margin-bottom: 15px;">Quick Access:</p>
+        <a href="/login" class="btn-feature">
+            <i class="fas fa-lock"></i> Get Started
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SME Business Portal | Authorized Access Only | All activities monitored</p>
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
